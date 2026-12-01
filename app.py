@@ -19,7 +19,13 @@ UPLOAD_DIR.mkdir(exist_ok=True)
 DEVICE_STORE = BASE_DIR / "devices.json"
 REQ_FILE = BASE_DIR / "requirements.txt"
 
-REQUIRED_PACKAGES = ["fastapi", "uvicorn", "python-multipart"]
+REQUIRED_PACKAGES = [
+    "fastapi",
+    "uvicorn",
+    "python-multipart",
+    "pyrogram",
+    "tgcrypto",
+]
 
 
 def ensure_dependencies() -> str:
